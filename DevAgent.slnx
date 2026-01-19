@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="00_SYSTEM_ROLE.md" />
+    <File Path="01_TECH_STACK.md" />
+    <File Path="02_ARCHITECTURE_RULES.md" />
+    <File Path="03_EXECUTION_PHASES.md" />
+    <File Path="04_AGENT_ROLES.md" />
+    <File Path="05_CODING_RULES.md" />
+    <File Path="06_MEMORY_RULES.md" />
+    <File Path="07_STOP_CONDITIONS.md" />
+  </Folder>
+  <Project Path="DevAgent.CLI/DevAgent.CLI.csproj" />
+  <Project Path="DevAgent.Core/DevAgent.Core.csproj" />
+  <Project Path="DevAgent.LLM/DevAgent.LLM.csproj" />
+  <Project Path="DevAgent.Models/DevAgent.Models.csproj" Id="4a568b51-ecdc-49ba-87b2-c8c2234a5bd2" />
+  <Project Path="DevAgent.Persistence/DevAgent.Persistence.csproj" />
+  <Project Path="DevAgent.Shared/DevAgent.Shared.csproj" Id="678e9b6b-e3ba-4f6e-88f9-74d02fbcf8e6" />
+  <Project Path="DevAgent.Tools/DevAgent.Tools.csproj" />
+</Solution>

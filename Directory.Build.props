@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <!-- Allow build to continue despite package conflicts -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);NU1605;NU1608;NU1701</NoWarn>
+    <!-- Suppress NuGet package resolution warnings -->
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Deterministic>false</Deterministic>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DevAgent.Persistence\DevAgent.Persistence.csproj" />
+    <ProjectReference Include="..\DevAgent.Tools\DevAgent.Tools.csproj" />
+    <ProjectReference Include="..\DevAgent.LLM\DevAgent.LLM.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
